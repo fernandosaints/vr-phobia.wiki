@@ -8,8 +8,6 @@ A partir de um sensor de batimento cardíaco conectado a uma placa de Arduino, o
 
 O programa é uma prova de conceito que tem como público-alvo pessoas com fobias específicas (Acrofobia, Nictofobia, Talassofobia e/ou Claustrofobia). Embora esteja funcional, ele ainda está em desenvolvimento e pode ser aprimorado em termos de personalização, expansão das cenas e integração com diferentes dispositivos de biofeedback. Não se trata de uma ferramenta utilitária totalmente acabada, mas de uma plataforma experimental para testar e explorar a viabilidade dessa abordagem.
 
-...
-
 ## Visão do Projeto
 
 ### Cenário Positivo 1
