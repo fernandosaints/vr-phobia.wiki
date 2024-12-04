@@ -21,3 +21,5 @@ Fernanda, uma profissional da área de saúde mental, decide testar o programa p
 
 ### Cenário Negativo 2
 Rodrigo possui acrofobia e decide testar a cena dessa fobia, onde ele é colocado no topo de um prédio alto no meio de uma cidade movimentada. O objetivo é atravessar para outro prédio de mesma altura, por uma estreita tábua de madeira. Ao dar seus primeiros passos sobre a tábua, seu batimento cardíaco começa a aumentar rapidamente. Quando ultrapassa 100 bpm, o programa remove a tábua de madeira, deixando Rodrigo em queda livre entre os dois prédios. Surpreendido pela resposta do sistema, Rodrigo não consegue gerenciar sua ansiedade. Ele tenta voltar a outra cena para retomar o controle, mas sente-se tão afetado pela experiência que não consegue superar o medo e decide não testar mais o programa naquele dia. Rodrigo, embora interessado, sente que a intensidade do cenário foi além do que ele estava preparado para lidar.
+
+## Documentação Técnica do Projeto
