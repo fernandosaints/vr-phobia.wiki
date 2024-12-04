@@ -9,3 +9,8 @@ A partir de um sensor de batimento cardíaco conectado a uma placa de Arduino, o
 ...
 
 ## Visão do Projeto
+
+### Cenário Positivo 1: (entra, se surpreende e explora mais mesmo depois de ultrapassar 100 bpm)
+### Cenário Positivo 2: (entra, se surpreende e consegue se controlar para não ultrapassar 100 bpm)
+### Cenário Negativo 1: (entra, se assusta demais e fecha)
+### Cenário Negativo 2: (entra, se surpreende, mas não consegue voltar para testar outra cena)
