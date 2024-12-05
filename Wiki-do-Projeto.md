@@ -34,3 +34,17 @@ Rodrigo possui acrofobia e decide testar a cena dessa fobia, onde ele é colocad
 
 * O software deve ser capaz de realizar as alterações no ambiente virtual sem atrasos perceptíveis ao usuário, garantindo uma taxa de atualização mínima de 60 quadros por segundo (fps).
 * O sistema deve permitir a inclusão de novas fobias sem comprometer a estabilidade.
+* O sistema deve ser fácil de usar tanto para profissionais quanto para usuários com fobias, fornecendo uma experiência de usuário agradável e intuitiva.
+
+### Modelo de arquitetura
+
+### Modelo funcional do software
+
+1. O sensor de batimento cardíaco coleta dados do usuário em tempo real.
+2. O Arduino processa e transmite esses dados para o software.
+3. O software recebe os dados e verifica se a frequência cardíaca ultrapassa 100 bpm.
+4. Se o limite for atingido, o software aciona as mudanças no ambiente virtual de acordo com a cena em exibição.
+5. As alterações na cena são renderizadas em tempo real, ajustando-se com base nas respostas fisiológicas.
+6. O ciclo de monitoramento e ajuste se repete até que a sessão seja encerrada.
+
+### Sobre o código
