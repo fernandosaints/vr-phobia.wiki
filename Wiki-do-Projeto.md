@@ -23,3 +23,14 @@ Fernanda, uma profissional da área de saúde mental, decide testar o programa p
 Rodrigo possui acrofobia e decide testar a cena dessa fobia, onde ele é colocado no topo de um prédio alto no meio de uma cidade movimentada. O objetivo é atravessar para outro prédio de mesma altura, por uma estreita tábua de madeira. Ao dar seus primeiros passos sobre a tábua, seu batimento cardíaco começa a aumentar rapidamente. Quando ultrapassa 100 bpm, o programa remove a tábua de madeira, deixando Rodrigo em queda livre entre os dois prédios. Surpreendido pela resposta do sistema, Rodrigo não consegue gerenciar sua ansiedade. Ele tenta voltar a outra cena para retomar o controle, mas sente-se tão afetado pela experiência que não consegue superar o medo e decide não testar mais o programa naquele dia. Rodrigo, embora interessado, sente que a intensidade do cenário foi além do que ele estava preparado para lidar.
 
 ## Documentação Técnica do Projeto
+
+### Requisitos funcionais
+
+* O sistema deve ser capaz de capturar os dados de frequência cardíaca do usuário através de um sensor conectado a uma placa Arduino.
+* O ambiente virtual deve reagir dinamicamente com base nos batimentos cardíacos, ajustando-se quando a frequência ultrapassa 100 bpm.
+* O software deve conter ao menos quatro cenas virtuais diferentes que representam fobias específicas: Acrofobia, Nictofobia, Talassofobia e Claustrofobia.
+
+### Requisitos não-funcionais
+
+* O software deve ser capaz de realizar as alterações no ambiente virtual sem atrasos perceptíveis ao usuário, garantindo uma taxa de atualização mínima de 60 quadros por segundo (fps).
+* O sistema deve permitir a inclusão de novas fobias sem comprometer a estabilidade.
