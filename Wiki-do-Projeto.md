@@ -66,3 +66,7 @@ O sistema é dividido em três camadas principais:
 6. O ciclo de monitoramento e ajuste se repete até que a sessão seja encerrada.
 
 ### Sobre o código
+
+Linguagem e técnicas utilizadas: O software foi desenvolvido utilizando Unity (para criação e gerenciamento do ambiente virtual) em combinação com C# (para a lógica de manipulação do ambiente e integração com o hardware). A interface entre o Arduino e o Unity foi feita utilizando SerialPort para comunicação via porta serial.
+
+Diretivas de Compilação: A compilação do código foi configurada para diferentes plataformas, incluindo dispositivos VR (Oculus, HTC Vive), com otimizações específicas para VR como o uso de XR Plugin Management no Unity.
