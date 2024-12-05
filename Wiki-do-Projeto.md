@@ -38,6 +38,24 @@ Rodrigo possui acrofobia e decide testar a cena dessa fobia, onde ele é colocad
 
 ### Modelo de arquitetura
 
+O sistema é dividido em três camadas principais:
+
+**Camada de Entrada (Hardware):**
+
+Sensor de Batimento Cardíaco: Coleta os dados de frequência cardíaca do usuário.
+Arduino: Recebe os dados do sensor, processa e envia os valores via porta serial para o computador.
+
+**Camada de Processamento (Lógica de Biofeedback):**
+
+Recebe os dados da placa Arduino.
+Analisa se o batimento cardíaco ultrapassa o limite de 100 bpm.
+Quando o limite é excedido, ativa alterações nas variáveis das cenas.
+
+**Camada de Apresentação (Ambiente Virtual):**
+
+Renderiza as cenas de fobias (acrofobia, nictofobia, talassofobia e claustrofobia) em um ambiente de realidade virtual.
+As mudanças nas cenas são feitas em tempo real com base nos dados de biofeedback, criando uma experiência responsiva e imersiva.
+
 ### Modelo funcional do software
 
 1. O sensor de batimento cardíaco coleta dados do usuário em tempo real.
