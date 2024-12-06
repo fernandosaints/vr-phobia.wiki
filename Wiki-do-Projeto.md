@@ -129,7 +129,7 @@ Diretivas de Compilação: A compilação do código foi configurada exclusivame
 * Passo 2: Se o projeto foi clonado recentemente, verifique se todos os pacotes e dependências estão instalados corretamente no Unity (o sistema pode pedir para instalar pacotes adicionais).
 * Passo 3: Tente reabrir o Unity e o projeto ou reiniciar o computador. Caso o problema persista, pode ser necessário reinstalar o Unity ou verificar a compatibilidade dos pacotes.
 
-**Caso o sensor não esteja capturando os dados corretamente, faça:"**
+**Caso o sensor não esteja capturando os dados corretamente, faça:**
 
 * Passo 1: Verifique a conexão do sensor ao Arduino e ao computador.
 * Passo 2: Teste o sensor diretamente no Arduino IDE (sem o Unity) para verificar se os dados de batimento cardíaco estão sendo lidos corretamente.
