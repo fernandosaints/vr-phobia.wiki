@@ -126,7 +126,16 @@ Diretivas de Compilação: A compilação do código foi configurada exclusivame
 **Caso o Unity não consiga carregar o projeto ou trava ao abrir, faça:**
 
 * Passo 1: Verifique se você está utilizando a versão correta do Unity. A versão usada para o desenvolvimento do projeto está especificada no arquivo README do repositório GitHub.
-
 * Passo 2: Se o projeto foi clonado recentemente, verifique se todos os pacotes e dependências estão instalados corretamente no Unity (o sistema pode pedir para instalar pacotes adicionais).
-
 * Passo 3: Tente reabrir o Unity e o projeto ou reiniciar o computador. Caso o problema persista, pode ser necessário reinstalar o Unity ou verificar a compatibilidade dos pacotes.
+
+**Caso o sensor não esteja capturando os dados corretamente, faça:"
+
+* Passo 1: Verifique a conexão do sensor ao Arduino e ao computador.
+* Passo 2: Teste o sensor diretamente no Arduino IDE (sem o Unity) para verificar se os dados de batimento cardíaco estão sendo lidos corretamente.
+* Passo 3: Se os dados estiverem corretos no Arduino, verifique o script no Unity que está recebendo esses dados e certifique-se de que a porta serial está configurada corretamente.
+
+**Caso o projeto trave ou apresente baixa performance, faça:**
+
+* Passo 1: Reduza a qualidade gráfica no Unity, ajustando as configurações de renderização nas opções de Edit > Project Settings > Quality.
+* Passo 2: Feche outros programas e processos que estejam consumindo recursos do sistema.
