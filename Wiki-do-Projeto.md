@@ -71,3 +71,18 @@ Linguagem e técnicas utilizadas: O software foi desenvolvido utilizando Unity (
 
 Diretivas de Compilação: A compilação do código foi configurada exclusivamente para plataformas VR (Oculus, HTC Vive, etc.), com otimizações específicas, como o uso de XR Plugin Management.
 
+## Manual de Utilização para Usuários Contemplados
+
+### Guia de instruções
+
+**Para clonar e executar o projeto:**
+
+* Passo 1: Instale o Unity Hub (se ainda não estiver instalado) e a versão do Unity usada no projeto (verifique o arquivo README do repositório para saber a versão correta).
+* Passo 2: Acesse o repositório do projeto no GitHub.
+* Passo 3: Copie o link de clonagem HTTPS ou SSH do repositório.
+* Passo 4: Abra o Git Bash (ou um terminal de sua preferência) e navegue até a pasta onde deseja clonar o projeto.
+* Passo 5: No terminal, execute o comando git clone <URL do repositório>.
+* Passo 6: Após o clone ser concluído, abra o Unity Hub e clique em “Add” para adicionar o projeto clonado.
+* Passo 7: Navegue até a pasta do projeto clonado e selecione-a. O projeto será carregado no Unity.
+* Passo 8: Certifique-se de que todos os pacotes necessários estão instalados (como o XR Plugin Management). O Unity pode solicitar a instalação de dependências adicionais; aceite essas solicitações.
+* Passo 9: Clique em "Play" no editor do Unity para iniciar o projeto e testar as cenas de realidade virtual.
