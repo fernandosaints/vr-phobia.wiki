@@ -121,7 +121,7 @@ Diretivas de Compilação: A compilação do código foi configurada exclusivame
 
 * Teste o sensor e a placa Arduino em uma aplicação simples antes de rodar o projeto no Unity, para evitar problemas de conexão durante a execução do programa.
 
-#### Exceções ou Potenciais Problemas:
+### Exceções ou Potenciais Problemas:
 
 **Caso o Unity não consiga carregar o projeto ou trava ao abrir, faça:**
 
