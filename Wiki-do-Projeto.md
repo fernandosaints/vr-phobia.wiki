@@ -121,3 +121,12 @@ Diretivas de Compilação: A compilação do código foi configurada exclusivame
 
 * Teste o sensor e a placa Arduino em uma aplicação simples antes de rodar o projeto no Unity, para evitar problemas de conexão durante a execução do programa.
 
+#### Exceções ou Potenciais Problemas:
+
+**Caso o Unity não consiga carregar o projeto ou trava ao abrir, faça:**
+
+* Passo 1: Verifique se você está utilizando a versão correta do Unity. A versão usada para o desenvolvimento do projeto está especificada no arquivo README do repositório GitHub.
+
+* Passo 2: Se o projeto foi clonado recentemente, verifique se todos os pacotes e dependências estão instalados corretamente no Unity (o sistema pode pedir para instalar pacotes adicionais).
+
+* Passo 3: Tente reabrir o Unity e o projeto ou reiniciar o computador. Caso o problema persista, pode ser necessário reinstalar o Unity ou verificar a compatibilidade dos pacotes.
