@@ -76,6 +76,7 @@ Diretivas de Compilação: A compilação do código foi configurada exclusivame
 ### Guia de instruções
 
 **Para clonar e executar o projeto:**
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 * Passo 1: Instale o Unity Hub (se ainda não estiver instalado) e a versão do Unity usada no projeto (verifique o arquivo README do repositório para saber a versão correta).
 * Passo 2: Acesse o repositório do projeto no GitHub.
