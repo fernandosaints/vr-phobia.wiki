@@ -87,13 +87,13 @@ Diretivas de Compilação: A compilação do código foi configurada exclusivame
 * Passo 8: Certifique-se de que todos os pacotes necessários estão instalados (como o XR Plugin Management). O Unity pode solicitar a instalação de dependências adicionais; aceite essas solicitações.
 * Passo 9: Clique em "Play" no editor do Unity para iniciar o projeto e testar as cenas de realidade virtual.
 
-> Alternativas:
+> Alternativa:
 
-* Download direto: Caso prefira, é possível baixar o projeto como um arquivo .zip diretamente do GitHub, descompactá-lo e seguir os passos a partir do Passo 6.
+Download direto: Caso prefira, é possível baixar o projeto como um arquivo .zip diretamente do GitHub, descompactá-lo e seguir os passos a partir do Passo 6.
 
 > Melhor opção:
 
-* Clonar o repositório via Git garante que você tenha acesso às atualizações mais recentes e facilita o controle de versões.
+Clonar o repositório via Git garante que você tenha acesso às atualizações mais recentes e facilita o controle de versões.
 
 **Para configurar o equipamento de realidade virtual, faça:**
 
@@ -104,7 +104,7 @@ Diretivas de Compilação: A compilação do código foi configurada exclusivame
 
 > Melhor opção:
 
-* Utilizar o dispositivo VR configurado corretamente proporcionará uma experiência completa e imersiva, especialmente para os testes de biofeedback.
+Utilizar o dispositivo VR configurado corretamente proporcionará uma experiência completa e imersiva, especialmente para os testes de biofeedback.
 
 **Para conectar e configurar o sensor de batimentos cardíacos com a placa Arduino, faça:**
 
@@ -113,11 +113,11 @@ Diretivas de Compilação: A compilação do código foi configurada exclusivame
 * Passo 3: No Unity, certifique-se de que o script que recebe os dados do Arduino está funcionando corretamente.
 * Passo 5: Após garantir que o sensor está capturando os batimentos corretamente, inicie a simulação no Unity clicando em "Play".
 
-> Alternativas:
+> Alternativa:
 
-* Uso de outros sensores: Se você estiver usando um sensor diferente, será necessário ajustar o código do Arduino e o script no Unity para que os dados do novo sensor sejam interpretados corretamente.
+Uso de outros sensores: Se você estiver usando um sensor diferente, será necessário ajustar o código do Arduino e o script no Unity para que os dados do novo sensor sejam interpretados corretamente.
 
 > Melhor opção:
 
-* Teste o sensor e a placa Arduino em uma aplicação simples antes de rodar o projeto no Unity, para evitar problemas de conexão durante a execução do programa.
+Teste o sensor e a placa Arduino em uma aplicação simples antes de rodar o projeto no Unity, para evitar problemas de conexão durante a execução do programa.
 
