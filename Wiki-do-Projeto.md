@@ -108,7 +108,7 @@ Diretivas de Compilação: A compilação do código foi configurada exclusivame
 
 **Para conectar e configurar o sensor de batimentos cardíacos com a placa Arduino, faça:**
 
-* Passo 1: Conecte o sensor de batimentos cardíacos ao Arduino e conecte a placa ao computador via cabo USB.
+* Passo 1: Conecte o sensor de batimentos cardíacos e oxímetro (modelo MAX30102) ao Arduino (modelo Uno R3) e conecte a placa ao computador via cabo USB.
 * Passo 2: Abra o Arduino IDE e carregue o código necessário para capturar os batimentos cardíacos e enviar os dados para o Unity. Esse código pode ser encontrado no repositório do projeto.
 * Passo 3: No Unity, certifique-se de que o script que recebe os dados do Arduino está funcionando corretamente.
 * Passo 5: Após garantir que o sensor está capturando os batimentos corretamente, inicie a simulação no Unity clicando em "Play".
